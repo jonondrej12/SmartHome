@@ -1,0 +1,408 @@
+{
+  "address": "Nová 1740/6",
+  "floors": [
+    {
+      "floorNumber": 0,
+      "rooms": [
+        {
+          "roomType": "LIVING_ROOM",
+          "sensors": [
+            {
+              "sensorType": "INTRUDER_SENSOR"
+            },
+            {
+              "sensorType": "HEAT_SENSOR"
+            }
+          ],
+          "devices": [
+            {
+              "onElectricityConsumption": 0.15,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "TV"
+              },
+              "deviceType": "TV"
+            },
+            {
+              "onElectricityConsumption": 0.06,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "LIGHTS"
+              },
+              "deviceType": "LIGHTS"
+            },
+            {
+              "onElectricityConsumption": 2.5,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "AIR_CONDITIONER"
+              },
+              "deviceType": "AIR_CONDITIONER"
+            },
+            {
+              "onElectricityConsumption": 0.01,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "OUTDOOR_BLINDS"
+              },
+              "deviceType": "OUTDOOR_BLINDS"
+            }
+          ],
+          "sportEquipment": [
+          ]
+        },
+        {
+          "roomType": "KITCHEN",
+          "sensors": [
+            {
+              "sensorType": "INTRUDER_SENSOR"
+            }
+          ],
+          "devices": [
+            {
+              "onElectricityConsumption": 0.2,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "foodPortions": 8,
+                "deviceType": "FRIDGE"
+              },
+              "deviceType": "FRIDGE"
+            },
+            {
+              "onElectricityConsumption": 0.06,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "LIGHTS"
+              },
+              "deviceType": "LIGHTS"
+            },
+            {
+              "onElectricityConsumption": 0.01,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "OUTDOOR_BLINDS"
+              },
+              "deviceType": "OUTDOOR_BLINDS"
+            }
+          ],
+          "sportEquipment": []
+        },
+        {
+          "roomType": "HALL",
+          "sensors": [
+            {
+              "sensorType": "LIGHT_SENSOR"
+            }
+          ],
+          "devices": [
+            {
+              "onElectricityConsumption": 0.06,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "LIGHTS"
+              },
+              "deviceType": "LIGHTS"
+            }
+          ],
+          "sportEquipment": [
+            {
+              "equipmentType": "RUNNING_SHOES"
+            }
+          ]
+        },
+        {
+          "roomType": "BACKYARD",
+          "sensors": [
+            {
+              "sensorType": "WEATHER_SENSOR"
+            }
+          ],
+          "devices": [
+          ],
+          "sportEquipment": [
+            {
+              "equipmentType": "BIKE"
+            }
+          ]
+        },
+        {
+          "roomType": "BATHROOM",
+          "sensors": [
+            {
+              "sensorType": "INTRUDER_SENSOR"
+            }
+          ],
+          "devices": [
+            {
+              "onElectricityConsumption": 1.0,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 50.0,
+              "wrappedDevice": {
+                "deviceType": "WASHING_MACHINE"
+              },
+              "deviceType": "WASHING_MACHINE"
+            },
+            {
+              "onElectricityConsumption": 0.06,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "LIGHTS"
+              },
+              "deviceType": "LIGHTS"
+            },
+            {
+              "onElectricityConsumption": 0.01,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "OUTDOOR_BLINDS"
+              },
+              "deviceType": "OUTDOOR_BLINDS"
+            }
+          ],
+          "sportEquipment": []
+        }
+
+      ]
+    },
+    {
+      "floorNumber": 1,
+      "rooms": [
+        {
+          "roomType": "BEDROOM",
+          "sensors": [
+          ],
+          "devices": [
+            {
+              "onElectricityConsumption": 0.15,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "TV"
+              },
+              "deviceType": "TV"
+            },
+            {
+              "onElectricityConsumption": 0.2,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "PLAY_STATION"
+              },
+              "deviceType": "PLAY_STATION"
+            },
+            {
+              "onElectricityConsumption": 0.06,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "LIGHTS"
+              },
+              "deviceType": "LIGHTS"
+            },
+            {
+              "onElectricityConsumption": 0.01,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "OUTDOOR_BLINDS"
+              },
+              "deviceType": "OUTDOOR_BLINDS"
+            }
+          ],
+          "sportEquipment": [
+            {
+              "equipmentType": "DUMBBELLS"
+            }
+          ]
+        },
+        {
+          "roomType": "BEDROOM",
+          "sensors": [
+          ],
+          "devices": [
+            {
+              "onElectricityConsumption": 0.02,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "cds": [
+                  {
+                    "name": "Karel Gott - Největší hity"
+                  },
+                  {
+                    "name": "Hitovek plná taška od Evy a Vaška"
+                  },
+                  {
+                    "name": "Duo Yamaha - 1001 nejlepších písní"
+                  }
+                ],
+                "deviceType": "CD_PLAYER"
+              },
+              "deviceType": "CD_PLAYER"
+            },
+            {
+              "onElectricityConsumption": 0.06,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "LIGHTS"
+              },
+              "deviceType": "LIGHTS"
+            },
+            {
+              "onElectricityConsumption": 0.01,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "OUTDOOR_BLINDS"
+              },
+              "deviceType": "OUTDOOR_BLINDS"
+            }
+          ],
+          "sportEquipment": [
+            {
+              "equipmentType": "YOGA_MAT"
+            }
+          ]
+        },
+        {
+          "roomType": "BEDROOM",
+          "sensors": [
+          ],
+          "devices": [
+            {
+              "onElectricityConsumption": 0.02,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "TELEPHONE"
+              },
+              "deviceType": "TELEPHONE"
+            },
+            {
+              "onElectricityConsumption": 0.06,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "LIGHTS"
+              },
+              "deviceType": "LIGHTS"
+            },
+            {
+              "onElectricityConsumption": 0.01,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "OUTDOOR_BLINDS"
+              },
+              "deviceType": "OUTDOOR_BLINDS"
+            }
+          ],
+          "sportEquipment": [
+            {
+              "equipmentType": "JUMP_ROPE"
+            }
+          ]
+        },
+        {
+          "roomType": "LIVING_ROOM",
+          "sensors": [
+          ],
+          "devices": [
+            {
+              "onElectricityConsumption": 0.2,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "PLAY_STATION"
+              },
+              "deviceType": "PLAY_STATION"
+            },
+            {
+              "onElectricityConsumption": 0.06,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "LIGHTS"
+              },
+              "deviceType": "LIGHTS"
+            },
+            {
+              "onElectricityConsumption": 0.01,
+              "onGasConsumption": 0.0,
+              "onWaterConsumption": 0.0,
+              "wrappedDevice": {
+                "deviceType": "OUTDOOR_BLINDS"
+              },
+              "deviceType": "OUTDOOR_BLINDS"
+            }
+          ],
+          "sportEquipment": [
+            {
+              "equipmentType": "BASKETBALL"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "residents": [
+    {
+      "name": "Jan Novák",
+      "age": 42,
+      "residentType": "DAD",
+      "hoursTillHungry": 5
+    },
+    {
+      "name": "Jana Nováková",
+      "age": 41,
+      "residentType": "MOM",
+      "hoursTillHungry": 6
+    },
+    {
+      "name": "Jakub Novák",
+      "age": 14,
+      "residentType": "SON",
+      "hoursTillHungry": 4
+    },
+    {
+      "name": "David Novák",
+      "age": 17,
+      "residentType": "SON",
+      "hoursTillHungry": 5
+    },
+    {
+      "name": "Daniela Nováková",
+      "age": 13,
+      "residentType": "DAUGHTER",
+      "hoursTillHungry": 4
+    },
+    {
+      "name": "Anna Nováková",
+      "age": 15,
+      "residentType": "DAUGHTER",
+      "hoursTillHungry": 5
+    }
+  ],
+  "pets": [
+    {
+      "name": "Azor",
+      "age": 6,
+      "hoursTillHungry": 7,
+      "petBowl": {
+        "maxFoodPortions": 3
+      },
+      "petType": "DOG"
+    }
+  ]
+}
