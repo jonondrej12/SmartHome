@@ -18,10 +18,10 @@ Projekt v Javě zaměřený na návrhové vzory. Aplikace simuluje obyvatele dom
 
 ## Reporty
 
-ActivityAndUsageReport - Jaká zařízení a sportovní vybavené použil každý obyvatel domu.
-ConsumptionReport - shrnutí kolik každé zařízení spotřebovalo elektřiny a vody
-EventReport - souhrn všech událostí, každá událost má zdroj a cíl, který na událost reaguje
-HouseConfigurationReport - konfigurace domu, výpis zařízení, senzor a obyvatel
+- ActivityAndUsageReport - Jaká zařízení a sportovní vybavené použil každý obyvatel domu.
+- ConsumptionReport - shrnutí kolik každé zařízení spotřebovalo elektřiny a vody
+- EventReport - souhrn všech událostí, každá událost má zdroj a cíl, který na událost reaguje
+- HouseConfigurationReport - konfigurace domu, výpis zařízení, senzor a obyvatel
 
 ### Návrhové vzory (Design patterns)
 
@@ -35,8 +35,8 @@ HouseConfigurationReport - konfigurace domu, výpis zařízení, senzor a obyvat
 
 - Java
 - knihovny:
-- gson - serializace dat do 
-org.json - načítání dat z JSONu
+-- gson - serializace dat do 
+--org.json - načítání dat z JSONu
 
 ## Spuštění projektu
 
