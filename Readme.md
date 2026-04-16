@@ -13,8 +13,8 @@ Projekt v Javě zaměřený na návrhové vzory. Aplikace simuluje obyvatele dom
 
 ## Funkce
 
-Ukládání a načítání konfigurace domu do json souboru
-Generování reportů o průběhu simulace
+- Ukládání a načítání konfigurace domu do json souboru
+- Generování reportů o průběhu simulace
 
 ## Reporty
 
