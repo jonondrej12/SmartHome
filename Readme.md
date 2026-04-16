@@ -35,8 +35,8 @@ Projekt v Javě zaměřený na návrhové vzory. Aplikace simuluje obyvatele dom
 
 - Java
 - knihovny:
--- gson - serializace dat do 
---org.json - načítání dat z JSONu
+  - gson - serializace dat do 
+  - org.json - načítání dat z JSONu
 
 ## Spuštění projektu
 
