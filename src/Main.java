@@ -12,11 +12,13 @@ public class Main {
 
     public static void main(String[] args) throws Exception {
         HouseLoader houseLoader = new HouseLoader();
+        //načtení konfigurace domu z JSON
         House house = houseLoader.loadHouse("houseConfig.json");
 
 
-
-        for (int i = 0; i < 300; i++) {
+        //simulace chytré domácnosti x ticků
+        int ticks = 300;
+        for (int i = 0; i < ticks; i++) {
             System.out.println("tick " + i);
 
             DeviceIterator deviceIterator = house.getDeviceIterator();
@@ -59,18 +61,15 @@ public class Main {
 
         }
 
-
+        //po průběhu simulace generování reportů
         ReportGenerator reportGenerator = new ReportGenerator(house);
         reportGenerator.generateHouseConfigurationReport();
         reportGenerator.generateEventReport();
         reportGenerator.generateActivityAndUsageReport();
         reportGenerator.generateConsumptionReport();
 
-     //   house.saveHouse(house, "house.json");
-
-
-
-
+        //uložení konfigurace domu do JSON
+        house.saveHouse(house, "house.json");
     }
 
 }
